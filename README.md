@@ -1,19 +1,14 @@
-# 📩 AI Spam Detection System
+# 📩 AI Spam & Scam Detection System
 
-A Machine Learning web application that detects whether a message is **Spam** or **Not Spam** using Natural Language Processing (NLP) and multiple classification algorithms.
-
-Built with:  
-- Python  
-- Scikit-learn  
-- TF-IDF Vectorization  
-- Streamlit  
-- Logistic Regression / Naive Bayes / Random Forest
+A Machine Learning project that detects whether a message is **Spam** or **Not Spam** using Natural Language Processing (NLP) and multiple classification algorithms.
 
 ---
 
 ## 🚀 Project Overview
 
-This project implements a complete Machine Learning pipeline for spam detection:
+This project implements a complete **Machine Learning pipeline** for detecting spam and scam messages.
+
+It includes:
 
 - Text preprocessing and cleaning  
 - TF-IDF feature extraction  
@@ -21,9 +16,9 @@ This project implements a complete Machine Learning pipeline for spam detection:
 - Best model selection  
 - Confusion matrix and ROC curve evaluation  
 - Model saving (.pkl files)  
-- Interactive web interface using Streamlit  
+- Interactive command-line testing  
 
-Users can enter any message and instantly receive a spam prediction with probability score.
+Users can input messages and instantly receive a prediction along with a probability score.
 
 ---
 
@@ -33,7 +28,7 @@ Users can enter any message and instantly receive a spam prediction with probabi
 - Lowercasing text  
 - Removing URLs  
 - Removing special characters  
-- Token cleaning  
+- Cleaning and normalizing text  
 
 ### 2️⃣ Feature Engineering
 - TF-IDF Vectorization  
@@ -59,19 +54,24 @@ The best-performing model is automatically selected based on accuracy.
 
 ---
 
-## 💻 Web Application
+## 🔍 Key Insights
 
-The project includes a **Streamlit web app** where users can:
-
-- Enter a message  
-- See spam probability  
-- Get instant classification  
+- The model learns patterns from common spam words like:
+  - “win”, “free”, “click”, “offer”
+- It can also detect modern scam-style messages such as:
+  - “Tuma fare urgently”
+  - “Send money I will refund”
+- Class imbalance is handled using `class_weight='balanced'`
 
 ---
 
-## 📂 Project Structure
+## 💻 How to Run the Project
 
-SpamDetectionProject/ │ ├── spam.csv ├── main.py ├── app.py ├── spam_model.pkl ├── vectorizer.pkl ├── requirements.txt └── README.md
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/your-username/spam-detection-project.git
+cd spam-detection-project
 
 
 ---
@@ -107,20 +107,7 @@ python main.py
 
 Follow the interactive prompts to test messages.
 
-🌐 Run the Web App
-streamlit run app.py
 
-Open in your browser at:
-
-http://localhost:8501
-🏆 Key Features
-
-✔ End-to-end ML pipeline
-✔ Model comparison and selection
-✔ Data visualization
-✔ Probability-based prediction
-✔ Saved and deployable model
-✔ Streamlit web interface
 
 📌 Example Spam Messages
 
@@ -134,13 +121,8 @@ http://localhost:8501
 
 Deep learning (LSTM / Neural Network)
 
-Word cloud visualization
 
-Online deployment (Streamlit Cloud)
 
-REST API integration
-
-Mobile integration
 
 👨‍💻 Author
 
@@ -149,3 +131,4 @@ Developed as a Machine Learning project for academic and event presentation purp
 
 ---
 
+JAYMOE$$$
