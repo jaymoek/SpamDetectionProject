@@ -122,13 +122,15 @@ Follow the interactive prompts to test messages.
 Deep learning (LSTM / Neural Network)
 
 
-
+SpamDetectionProject/
+│
+├── spam.csv
+├── main.py
+├── spam_model.pkl
+├── vectorizer.pkl
+├── requirements.txt
+└── README.md
 
 👨‍💻 Author
-
-Developed as a Machine Learning project for academic and event presentation purposes.
-
-
----
-
-JAYMOE$$$
+Jaymoe
+Machine Learning Enthusiast 🚀
